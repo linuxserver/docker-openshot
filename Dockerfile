@@ -11,7 +11,6 @@ LABEL maintainer="aptalca"
 
 # title
 ENV TITLE=OpenShot \
-    NO_GAMEPAD=true \
     PIXELFLUX_WAYLAND=true
 
 RUN \
